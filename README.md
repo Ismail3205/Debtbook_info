@@ -8,9 +8,9 @@ DebtBook создан как современная замена бумажны�
 
 ## 🎬 Видео о приложении
 
-[![Видео о DebtBook (чуть больше минуты)](screenshots/video-preview.jpg)](video/debtbook-promo.mp4)
+[![Видео о DebtBook (чуть больше минуты)](screenshots/video-preview.jpg)](https://cdn.jsdelivr.net/gh/Ismail3205/Debtbook_info@main/video/debtbook-promo.mp4)
 
-Нажмите на картинку, чтобы посмотреть.
+Нажмите на картинку, чтобы посмотреть видео.
 
 ---
 
